@@ -1,2 +1,2 @@
-- [Introducción](Introducción)
+- [Home](Introducción)
 - [Database Core](Database Core)
