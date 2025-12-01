@@ -16,11 +16,11 @@ Se encarga de la gestión de archivos, este maneja operaciones de almacenamiento
 * Inicialización de Archivos: Gestiona múltiples archivos incluyendo un archivo de datos principal y un archivo de cabecera que almacena metadatos sobre espacio libre. Calcula tamaños de archivo e inicializa el sistema de seguimiento de espacio libre.
 * Gestión de Espacio Libre: Implementa una estructura de datos de lista libre utilizando un enfoque de lista enlazada donde las posiciones de registros eliminados se rastrean y reutilizan para nuevos registros. La cabeza de esta lista libre se persiste en un archivo de cabecera.
 * Operaciones de Almacenamiento de Registros:
-* > Agregar registros: Al agregar un registro, primero verifica la lista libre para espacio reutilizable. Si está disponible, recicla esa posición; de lo contrario, agrega al final del archivo.
-* > Leer registros: Lee datos binarios de posiciones específicas del archivo y los convierte nuevamente en registros estructurados.
-* > Escribir registros: Escribe datos de registros serializados en desplazamientos de bytes específicos en el archivo.
-* > Eliminación Lógica: Los registros no se eliminan físicamente sino que se marcan como eliminados actualizando su puntero siguiente y agregando su posición a la lista libre, permitiendo reutilización eficiente del espacio.
-* > Recuperación por Lotes: Puede escanear todos los registros almacenados y devolver solo los válidos (no eliminados).
+> * Agregar registros: Al agregar un registro, primero verifica la lista libre para espacio reutilizable. Si está disponible, recicla esa posición; de lo contrario, agrega al final del archivo.
+> * Leer registros: Lee datos binarios de posiciones específicas del archivo y los convierte nuevamente en registros estructurados.
+> * Escribir registros: Escribe datos de registros serializados en desplazamientos de bytes específicos en el archivo.
+> * Eliminación Lógica: Los registros no se eliminan físicamente sino que se marcan como eliminados actualizando su puntero siguiente y agregando su posición a la lista libre, permitiendo reutilización eficiente del espacio.
+> * Recuperación por Lotes: Puede escanear todos los registros almacenados y devolver solo los válidos (no eliminados).
 
 # Modelos de Datos
 Proporciona la infraestructura de definición de esquema y serialización.
