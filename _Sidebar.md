@@ -1,2 +1,5 @@
 - [Introducción](Home)
-- [Database Core](Database Core)
+- [Database Core](DatabaseCore)
+- [Sistema SQL](SistemaSQL)
+- [Índices](Índices)
+- [Sistema Multimedia](SistemaMultimedia)
