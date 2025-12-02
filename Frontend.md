@@ -7,3 +7,4 @@
 
 # Capturas de pantalla de la funcionalidad del sistema
 ![partefrans](https://github.com/user-attachments/assets/580e68bc-7dbb-4ceb-ba5c-5c039f6e63fa)
+![tyu](https://github.com/user-attachments/assets/e5fef74f-5373-45f1-815d-bc88e60f69bc)
