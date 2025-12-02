@@ -5,3 +5,4 @@
 - [Sistema SQL](SistemaSQL)
 - [Índices](Índices)
 - [Frontend](Frontend)
+- [Informe Entrega Parcial](InformeAnteriorEntregaProyecto1)
