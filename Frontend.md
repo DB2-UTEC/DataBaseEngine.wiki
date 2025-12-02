@@ -1,3 +1,6 @@
+# Interfaz Gráfica
+![asa](https://github.com/user-attachments/assets/c60d623f-ce67-4919-ae34-13cb1c1f49bc)
+
 # Manual del usuario
 <img width="554" height="622" alt="UserManual" src="https://github.com/user-attachments/assets/227dc8ca-7b1c-497d-a163-f0021c15f957" />
 
