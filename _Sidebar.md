@@ -1,5 +1,7 @@
 - [Introducción](Home)
+- [Backend - Índice Invertido para texto](SistemaTexto)
+- [Backend - Índice Invertido para descriptores locales](SistemaMultimedia)
 - [Database Core](DatabaseCore)
 - [Sistema SQL](SistemaSQL)
 - [Índices](Índices)
-- [Sistema Multimedia](SistemaMultimedia)
+- [Frontend](Frontend)
