@@ -1,0 +1,1 @@
+# Mecanismo de construcción de índices invertidos en PostgreSQL
