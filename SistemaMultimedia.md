@@ -20,3 +20,8 @@ Se tienen estas medidas fundamentales de distancia y similitud:
 * Similitud de Coseno: Mide el ángulo entre vectores, adecuada para comparar representaciones de características normalizadas.
 * Distancia Euclidiana: Computa distancia L2 entre vectores para mediciones de proximidad geométrica.
 * Cálculo TF-IDF: Proporciona funcionalidad básica de ponderación de términos.
+
+# Impacto de la maldición de la dimensionalidad y estrategias para mitigarla
+En el proyecto, se utilizaron descriptores locales SIFT (128 dimensiones por punto clave) para representar características de las imágenes. Sin embargo, trabajar en espacios de alta dimensión genera el problema conocido como maldición de la dimensionalidad, donde las distancias entre vectores pierden significado, aumenta el costo computacional y disminuye la eficiencia en tareas de búsqueda y agrupamiento.
+
+Para mitigar este efecto, se aplicaron estrategias como la reducción de dimensionalidad mediante PCA, que permite conservar la mayor parte de la información reduciendo el tamaño de los vectores; y el uso de modelos de Bag of Visual Words (BoVW), que cuantizan los descriptores en un espacio compacto, facilitando la comparación entre imágenes. Estas técnicas mejoran la eficiencia y precisión del sistema sin comprometer significativamente la representatividad de las características.
