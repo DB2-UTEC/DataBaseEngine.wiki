@@ -45,15 +45,49 @@ Normalización | Penaliza documentos largos (opcional). | Penaliza documentos la
 
 ### Query 1:'colegio'
 
+<google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+k | postgres (GIN) | nuestro SPIMI
+-- | -- | --
+1 | 0,073 | 0,075
+2 | 0,052 | 0,087
+5 | 0,059 | 0,082
+10 | 0,065 | 0,089
+
+
+
 <img width="916" height="579" alt="image" src="https://github.com/user-attachments/assets/4c7a2875-cea8-4e8a-964b-4ea8b5fa0c8d" />
 
 
 ### Query 2: 'economía'
 
+<google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+k | postgres(GIN) | nuestro SPIMI
+-- | -- | --
+1 | 0,06 | 0,106
+2 | 0,046 | 0,079
+5 | 0,047 | 0,08
+10 | 0,055 | 0,078
+20 | 0,051 | 0,085
+50 | 0,052 | 0,083
+
+
+
 <img width="916" height="579" alt="image" src="https://github.com/user-attachments/assets/465254bb-c900-4583-bf8e-9c7dc759e8e8" />
 
 
 ### Query 3: 'comercio gestión'
+
+<google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+k | postgres(GIN) | nuestro SPIMI
+-- | -- | --
+1 | 0,079 | 0,087
+2 | 0,061 | 0,081
+5 | 0,059 | 0,081
+10 | 0,066 | 0,077
+20 | 0,056 | 0,077
+40 | 0,067 | 0,096
+
+
 
 <img width="916" height="579" alt="image" src="https://github.com/user-attachments/assets/e0315907-7dd0-4785-bb46-10bc5c101957" />
 
