@@ -70,7 +70,7 @@ k | tiempo postgres(GIN) ms | tiempo nuestro SPIMI ms
 
 
 
-<img width="916" height="579" alt="image" src="https://github.com/user-attachments/assets/465254bb-c900-4583-bf8e-9c7dc759e8e8" />
+<img width="720" height="450" alt="image" src="https://github.com/user-attachments/assets/465254bb-c900-4583-bf8e-9c7dc759e8e8" />
 
 
 ### Query 3: 'comercio gestión'
@@ -85,9 +85,7 @@ k | tiempo postgres(GIN) ms | tiempo nuestro SPIMI ms
 20 | 0,056 | 0,077
 40 | 0,067 | 0,096
 
-
-
-<img width="916" height="579" alt="image" src="https://github.com/user-attachments/assets/e0315907-7dd0-4785-bb46-10bc5c101957" />
+<img width="720" height="450" alt="image" src="https://github.com/user-attachments/assets/e0315907-7dd0-4785-bb46-10bc5c101957" />
 
 
 
