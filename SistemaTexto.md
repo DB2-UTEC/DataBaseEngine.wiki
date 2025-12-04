@@ -53,9 +53,7 @@ k | tiempo postgres (GIN) ms | tiempo nuestro SPIMI ms
 5 | 0,059 | 0,082
 10 | 0,065 | 0,089
 
-
-
-<img width="720" height="180" alt="image" src="https://github.com/user-attachments/assets/4c7a2875-cea8-4e8a-964b-4ea8b5fa0c8d" />
+<img width="720" height="450" alt="image" src="https://github.com/user-attachments/assets/4c7a2875-cea8-4e8a-964b-4ea8b5fa0c8d" />
 
 
 ### Query 2: 'economía'
