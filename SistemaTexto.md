@@ -41,5 +41,20 @@ Normalización | Penaliza documentos largos (opcional). | Penaliza documentos la
 </div>
 
 
+## Pruebas 
+
+query1 (colegio)
+<img width="916" height="579" alt="image" src="https://github.com/user-attachments/assets/4c7a2875-cea8-4e8a-964b-4ea8b5fa0c8d" />
+
+
+query2 (economía)
+<img width="916" height="579" alt="image" src="https://github.com/user-attachments/assets/465254bb-c900-4583-bf8e-9c7dc759e8e8" />
+
+
+query3 (comercio gestión)
+<img width="916" height="579" alt="image" src="https://github.com/user-attachments/assets/e0315907-7dd0-4785-bb46-10bc5c101957" />
+
+
+
 Excel de graficas y registro de tiempos: 
 https://docs.google.com/spreadsheets/d/1p5fmxGeC2YK0kQIwK5jOi4QuOs9Y_uwps-XCzduqhs0/edit?usp=sharing
