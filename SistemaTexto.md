@@ -45,7 +45,7 @@ Normalización | Penaliza documentos largos (opcional). | Penaliza documentos la
 
 ### Query 1:'colegio'
 
-<google-sheets-html-origin><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+<google-sheets-html-origin><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}-->
 k | tiempo postgres (GIN) ms | tiempo nuestro SPIMI ms
 -- | -- | --
 1 | 0,073 | 0,075
@@ -58,7 +58,7 @@ k | tiempo postgres (GIN) ms | tiempo nuestro SPIMI ms
 
 ### Query 2: 'economía'
 
-<google-sheets-html-origin><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+<google-sheets-html-origin><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}-->
 k | tiempo postgres(GIN) ms | tiempo nuestro SPIMI ms
 -- | -- | --
 1 | 0,06 | 0,106
@@ -75,7 +75,7 @@ k | tiempo postgres(GIN) ms | tiempo nuestro SPIMI ms
 
 ### Query 3: 'comercio gestión'
 
-<google-sheets-html-origin><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+<google-sheets-html-origin><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}-->
 k | tiempo postgres(GIN) ms | tiempo nuestro SPIMI ms
 -- | -- | --
 1 | 0,079 | 0,087
